@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "400430949008",
+    "firebase_url": "https://appuas-13c79-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "appuas-13c79",
+    "storage_bucket": "appuas-13c79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400430949008:android:3b6e5861daf6cd24e2ae15",
+        "android_client_info": {
+          "package_name": "com.example.appuas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCroTKa8kaB3V4AByST7adOD1hsDBLNE5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
